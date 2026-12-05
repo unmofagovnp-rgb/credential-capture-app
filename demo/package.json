@@ -1,0 +1,12 @@
+{
+  "name": "railway-credential-capture",
+  "version": "1.0.0",
+  "description": "Node.js credential capture demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
